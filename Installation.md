@@ -1,0 +1,1 @@
+你可以在以下的地址下载微北洋的正式版：https://mobile.twt.edu.cn/
